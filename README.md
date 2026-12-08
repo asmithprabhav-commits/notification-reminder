@@ -13,7 +13,9 @@ python -m pip install -r requirements.txt
 python notifier.py -m "Stand up and stretch" --title "Break"
 ```
 
-Add `--interval 30 --count 4` to send four reminders at 30-minute intervals, starting now. With `--snooze 10`, press Enter after the first reminder to get it again in ten minutes. Run `python notifier.py --help` for the other options.
+Add `--interval 30 --count 4` to send four reminders at 30-minute intervals, starting now. If you omit `--count`, press Ctrl+C in the terminal to stop the reminders.
+
+For a one-time reminder, add `--snooze 10` and press Enter in the terminal after the first notification to get it again in ten minutes. Run `python notifier.py --help` for the other options.
 
 Sending notifications depends on the desktop's notification service. The script exits with a message if it can't send one.
 
